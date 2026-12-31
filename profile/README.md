@@ -1,10 +1,18 @@
-# ApkayA Inc.
-
+<!-- ApkayA Inc. public organization profile -->
 <p align="center">
-  <strong>Building technology for a more intelligent, connected, and creative world.</strong>
+  <img src="https://raw.githubusercontent.com/ApkayA-Inc/.github/main/profile/assets/apkaya-ecosystem-banner.svg" alt="ApkayA Inc. — Building what comes next" width="100%" />
 </p>
 
 <p align="center">
+  <a href="https://github.com/ApkayA-Inc"><img src="https://img.shields.io/badge/Organization-ApkayA%20Inc.-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="ApkayA Inc. GitHub organization" /></a>
+  <img src="https://img.shields.io/badge/AI-Intelligence-0891b2?style=for-the-badge" alt="Artificial intelligence" />
+  <img src="https://img.shields.io/badge/Creative-Technology-6366f1?style=for-the-badge" alt="Creative technology" />
+  <img src="https://img.shields.io/badge/Enterprise-Software-7c3aed?style=for-the-badge" alt="Enterprise software" />
+  <img src="https://img.shields.io/badge/Web3-Infrastructure-0f766e?style=for-the-badge" alt="Web3 infrastructure" />
+</p>
+
+<p align="center">
+  <strong>Building technology for a more intelligent, connected, and creative world.</strong><br/>
   Artificial Intelligence · Creative Technology · Social Platforms · Enterprise Software · Web3
 </p>
 
@@ -39,74 +47,44 @@ We aim to:
 
 We are developing five major product initiatives.
 
-### 01 — ApkayA AI
-
-**Intelligent infrastructure. Creative possibilities.**
-
-Our AI ecosystem consists of two complementary products:
-
-**ApkayA AI Platform** is a multi-provider AI infrastructure and orchestration platform designed to unify model access, intelligent routing, agent workflows, usage management, secure tool execution, and organizational controls.
-
-Its architectural direction includes:
-- Multi-provider AI integrations and model capability intelligence.
-- AI agents and persistent workflows.
-- MHIDRA — Multi-Model Hybrid Intelligence & Dynamic Reasoning Architecture.
-- Quick, Balanced, Deep, and Coder reasoning modes.
-- Usage, cost, authorization, and operational controls.
-- Developer-oriented APIs and extensibility.
-
-**ApkayA AI Studio** is a creative application intended to bring AI-assisted production into one connected workspace, including image, video, audio, and broader creative project workflows.
-
-Together, Platform and Studio separate AI infrastructure from the creative experiences built on top of it.
-
-**Development status:** Active development. Core infrastructure foundations and the initial creative workspace are being developed. Complete production workflows and commercial availability remain future milestones.
-
-### 02 — ApkayASocial
-
-**Technology for communities, creators, and digital connections.**
-
-ApkayASocial is a modular social-platform initiative encompassing:
-- Identity and user profiles.
-- Social connections and communities.
-- Content publishing and discovery.
-- Messaging and notifications.
-- Stories and media experiences.
-- Creator-oriented and community features.
-- Extensible platform capabilities.
-
-**Development status:** Application and platform implementation is documented in its repository. Deployment, live infrastructure, and commercial launch remain separate milestones.
-
-### 03 — ApkayA Enterprise Platform
-
-**Infrastructure and operational technology for modern businesses.**
-
-ApkayA Enterprise Platform is designed as a unified enterprise control plane for:
-- Web application firewall and security operations.
-- Cloud and hosting management.
-- Multi-provider billing and subscriptions.
-- Software licensing and entitlement management.
-- White-label and reseller capabilities.
-- Extensible modules and marketplaces.
-- AI-assisted operational intelligence.
-
-**Development status:** Privately maintained product under development. Deployment and commercial-release readiness require separate verification.
-
-### 04 — ApkayA Web3Platform
-
-**Developer infrastructure for the decentralized web.**
-
-ApkayA Web3Platform focuses on infrastructure and development tools for blockchain applications, including:
-- Transaction-processing infrastructure.
-- Backend wallet management.
-- Smart-contract deployment tools.
-- Blockchain APIs and developer SDKs.
-- Developer dashboards and command-line tools.
-- Mobile and game-engine integrations.
-- Multi-chain development support.
-
-**Development status:** A substantial developer-infrastructure foundation is documented. Production operations and broader ecosystem adoption remain ongoing goals.
-
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · ApkayA AI</h3>
+      <strong>Intelligent infrastructure. Creative possibilities.</strong>
+      <p><a href="https://github.com/ApkayA-Inc/ApkayA-AI-Platform">AI Platform</a> provides multi-provider AI infrastructure, model intelligence, routing, agent workflows, secure tool execution, and organizational controls.</p>
+      <p><a href="https://github.com/ApkayA-Inc/ApkayA-AI-Studio">AI Studio</a> is the creative workspace direction for image, video, audio, and connected project workflows.</p>
+      <p><sub>Development status: Active development. Core infrastructure and the initial creative workspace are being built; complete production workflows remain future milestones.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · ApkayASocial</h3>
+      <strong>Technology for communities and creators.</strong>
+      <p>A modular social-platform direction encompassing identity, profiles, communities, content, discovery, messaging, notifications, and creator experiences.</p>
+      <p><sub>Development status: Application and platform implementation is documented; deployment and commercial launch are separate milestones.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · ApkayA Enterprise Platform</h3>
+      <strong>Infrastructure for modern businesses.</strong>
+      <p>A unified enterprise control-plane direction for security operations, WAF, cloud and hosting, billing, licensing, white-label capabilities, and AI-assisted operations.</p>
+      <p><sub>Development status: Privately maintained product under development; deployment and commercial-release readiness require separate verification.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · ApkayA Web3Platform</h3>
+      <strong>Developer infrastructure for the decentralized web.</strong>
+      <p>Blockchain transaction services, wallet infrastructure, smart-contract tooling, APIs, SDKs, dashboards, CLI tooling, and multi-chain development support.</p>
+      <p><sub>Development status: A substantial developer-infrastructure foundation is documented; production operations remain an ongoing goal.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>05 · Shared Technology & Research</h3>
+      <strong>Reusable foundations across the ecosystem.</strong>
+      <p>Shared engineering practices, internal developer tooling, security foundations, design systems, and research that support independent products without forcing them into a single application.</p>
+    </td>
+  </tr>
+</table>
 
 ## How Our Ecosystem Fits Together
 
@@ -128,6 +106,21 @@ The goal is not to force every product into one application. It is to develop in
 - **Practical innovation:** We prioritize useful capabilities and real product requirements over unsupported technology claims.
 - **Long-term sustainability:** We aim to build maintainable products and commercially sustainable business models.
 - **Transparent progress:** We distinguish implemented functionality from tested, deployed, and commercially available products.
+
+## Leadership
+
+<p align="left">
+  <a href="https://github.com/devflames">
+    <img src="https://github.com/devflames.png" width="112" alt="GitHub profile avatar for devflames" />
+  </a>
+</p>
+
+**[Albert — @devflames](https://github.com/devflames)**  
+Founder · Chief Executive Officer · Developer
+
+Leading ApkayA Inc.'s product direction and hands-on software development across its technology ecosystem.
+
+[View personal GitHub profile](https://github.com/devflames)
 
 ## Where We Are Going
 
@@ -156,9 +149,10 @@ Investment and partnership discussions are exploratory and subject to appropriat
 
 ## Connect With ApkayA Inc.
 
-**GitHub Organization:** [github.com/ApkayA-Inc](https://github.com/ApkayA-Inc)
+**GitHub Organization:** [github.com/ApkayA-Inc](https://github.com/ApkayA-Inc)  
+**Founder & Developer:** [github.com/devflames](https://github.com/devflames)
 
-Our official corporate website and business contact channels will be published here when established.
+Our official corporate website and business contact channels will be published here after the company domain and contact infrastructure are established.
 
 ---
 
