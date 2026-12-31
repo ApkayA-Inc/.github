@@ -50,41 +50,41 @@ We are developing five major product initiatives.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · ApkayA AI</h3>
-      <strong>Intelligent infrastructure. Creative possibilities.</strong>
-      <p><a href="https://github.com/ApkayA-Inc/ApkayA-AI-Platform">AI Platform</a> provides multi-provider AI infrastructure, model intelligence, routing, agent workflows, secure tool execution, and organizational controls.</p>
-      <p><a href="https://github.com/ApkayA-Inc/ApkayA-AI-Studio">AI Studio</a> is the creative workspace direction for image, video, audio, and connected project workflows.</p>
-      <p><sub>Development status: Active development. Core infrastructure and the initial creative workspace are being built; complete production workflows remain future milestones.</sub></p>
+      <h3>01 · ApkayA AI Platform</h3>
+      <strong>Intelligent infrastructure and orchestration.</strong>
+      <p>Multi-provider model access, capability intelligence, intelligent routing, agent workflows, secure tool execution, organizational controls, and MHIDRA reasoning modes.</p>
+      <p><sub>Development status: Active development. Core infrastructure foundations are implemented; additional provider intelligence, orchestration, and production verification remain in progress.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · ApkayASocial</h3>
-      <strong>Technology for communities and creators.</strong>
-      <p>A modular social-platform direction encompassing identity, profiles, communities, content, discovery, messaging, notifications, and creator experiences.</p>
-      <p><sub>Development status: Application and platform implementation is documented; deployment and commercial launch are separate milestones.</sub></p>
+      <h3>02 · ApkayA AI Studio</h3>
+      <strong>A connected workspace for creative production.</strong>
+      <p>AI-assisted image, video, audio, and creative project workflows, built on the shared Platform infrastructure and AADS design foundations.</p>
+      <p><sub>Development status: Initial workspace and design foundations are implemented; complete generation and project workflows remain in development.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · ApkayA Enterprise Platform</h3>
+      <h3>03 · ApkayASocial</h3>
+      <strong>Technology for communities and creators.</strong>
+      <p>A modular social-platform direction encompassing identity, profiles, communities, content, discovery, messaging, notifications, and creator experiences.</p>
+      <p><sub>Development status: Application and platform implementation is documented; deployment and commercial launch are separate milestones.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · ApkayA Enterprise Platform</h3>
       <strong>Infrastructure for modern businesses.</strong>
       <p>A unified enterprise control-plane direction for security operations, WAF, cloud and hosting, billing, licensing, white-label capabilities, and AI-assisted operations.</p>
       <p><sub>Development status: Privately maintained product under development; deployment and commercial-release readiness require separate verification.</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>04 · ApkayA Web3Platform</h3>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>05 · ApkayA Web3Platform</h3>
       <strong>Developer infrastructure for the decentralized web.</strong>
       <p>Blockchain transaction services, wallet infrastructure, smart-contract tooling, APIs, SDKs, dashboards, CLI tooling, and multi-chain development support.</p>
       <p><sub>Development status: A substantial developer-infrastructure foundation is documented; production operations remain an ongoing goal.</sub></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>05 · Shared Technology & Research</h3>
-      <strong>Reusable foundations across the ecosystem.</strong>
-      <p>Shared engineering practices, internal developer tooling, security foundations, design systems, and research that support independent products without forcing them into a single application.</p>
-    </td>
-  </tr>
-</table>
+</table>>
 
 ## How Our Ecosystem Fits Together
 
@@ -115,10 +115,10 @@ The goal is not to force every product into one application. It is to develop in
   </a>
 </p>
 
-**[Albert — @devflames](https://github.com/devflames)**  
-Founder · Chief Executive Officer · Developer
+**[@devflames](https://github.com/devflames)**  
+Chief Executive Officer · Developer
 
-Leading ApkayA Inc.'s product direction and hands-on software development across its technology ecosystem.
+Responsible for ApkayA Inc.'s product direction and hands-on software development across its technology ecosystem.
 
 [View personal GitHub profile](https://github.com/devflames)
 
